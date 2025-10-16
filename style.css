@@ -84,3 +84,19 @@ header ul{
     margin: 8px;
     
 }
+.fourth-sec{
+    background-color: #E5E7EB;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 100px;
+    padding: 100px 450px;
+    font-size: 36px;
+    color:#1F2937;
+    font-weight: 300;
+}
+.fourth-sec b{
+    align-self: flex-end;
+    font-size: 24px;
+    font-weight: 900;
+}
