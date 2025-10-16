@@ -56,3 +56,31 @@ header ul{
     color: white;
     font-weight: 700;
 }
+#info{
+    text-align: center;
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+    padding: 36px;
+}
+.third-sec{
+    display:flex;
+    justify-content: center;
+    flex: 1;
+    gap: 32px;
+}
+.third-sec ul{
+    list-style: none;
+    max-width: 175px;
+    text-align: center;
+
+}
+
+.third-sec .top{
+    border: 4px #3882F6 solid;
+    padding: 75px;
+    gap: 25px;
+    border-radius: 15px;
+    margin: 8px;
+    
+}
