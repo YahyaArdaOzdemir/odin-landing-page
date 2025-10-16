@@ -131,3 +131,12 @@ header ul{
     font-weight: 700;
     font-size: 16px;
 }
+footer{
+    display:flex;
+    background-color: #1F2937;
+    color: #F9FAF8;
+    padding: 50px;    
+    justify-content: space-around;
+    font-size: 18px;
+    color: #E5E7EB;
+}
