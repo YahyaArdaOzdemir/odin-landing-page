@@ -100,3 +100,34 @@ header ul{
     font-size: 24px;
     font-weight: 900;
 }
+.fifth-sec{
+    padding: 100px;
+}
+.fifth-sec div{
+    display: flex;
+    background-color: #3882F6;
+    border-radius: 10px;
+    padding: 50px;
+    justify-content: space-around;
+    color: #E5E7EB;
+    margin: 0px 200px;
+    
+}
+#action{
+    font-weight: 700;
+    font-size: 24px;
+    color: #F9FAF8;
+}
+.fifth-sec ul{
+    list-style: none;
+}
+.fifth-sec button{
+    margin-top: 10px;
+    padding: 7px 36px;
+    border-radius: 10px;
+    background-color: #3882F6;
+    border: solid white;
+    color: white;
+    font-weight: 700;
+    font-size: 16px;
+}
